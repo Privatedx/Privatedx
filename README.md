@@ -48,12 +48,6 @@ status:     training on Codeforces, shipping on GitHub
 
 </div>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Privatedx&theme=matrix&hide_border=true&bg_color=000000&color=00ff41&line=00ff41&point=ffffff" width="95%"/>
-
-</div>
-
 ---
 
 ```console
