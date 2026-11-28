@@ -38,7 +38,7 @@ root@privatedx:~$ uptime
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Privatedx/Privatedx/main/assets/matrix-rain.gif" width="85%" alt="Matrix digital rain" />
+  <img src="https://raw.githubusercontent.com/Privatedx/Privatedx/main/matrix-rain.gif" width="85%" alt="Matrix digital rain" />
 </p>
 
 ---
