@@ -1,62 +1,68 @@
-<div align="center">
+<!-- ===================================================== -->
+<!--                 PRIVATEDX PROFILE README               -->
+<!-- ===================================================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b00,100:00ff41&height=180&section=header&text=PRIVATEDX&fontSize=42&fontColor=00ff41&animation=fadeIn&fontAlignY=35&desc=ACCESS%20GRANTED&descAlignY=60&descSize=14" width="100%"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B16,100:00FF41&height=220&section=header&text=PRIVATEDX&fontSize=58&fontColor=00FF41&fontAlignY=35&desc=GEOINT%20%7C%20DATA%20%7C%20CODE&descSize=16&descColor=FFFFFF&descAlignY=58&animation=twinkling" width="100%" />
+</p>
 
-</div>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=700&color=00FF41&center=true&vCenter=true&width=850&height=100&lines=Initializing+Privatedx...;Geospatial+Intelligence+%7C+Data+Science;Satellite+imagery+%26+remote+sensing;Machine+Learning+%7C+XGBoost;Building+SYMBIOSE-TTA+%F0%9F%8C%B2;Competitive+programming+%7C+Problem+solving;Low+profile.+High+signal." alt="Typing SVG" />
+  </a>
+</p>
+
+---
 
 ```console
 root@privatedx:~$ whoami
-> Walid Karbal — INSEA, Morocco
+
+> Walid Karbal
+> INSEA | Morocco
+
 root@privatedx:~$ cat /etc/mission.txt
-> Geospatial intelligence. Competitive programming. Code that holds up.
+
+> Geospatial intelligence.
+> Data-driven solutions.
+> Competitive programming.
+> Building technology that matters.
+
 root@privatedx:~$ uptime
-> Always compiling...
-```
 
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=competitive+programmer;python+%7C+javascript+%7C+data;geospatial+%2B+satellite+analytics;low+profile%2C+high+signal)](https://git.io/typing-svg)
-
-</div>
-
----
-
-### `~/arsenal`
-
-```yaml
-languages:  [Python, JavaScript, SageMath]
-domains:    [geospatial analytics, competitive programming, data]
-tooling:    [Linux, Git, Google Earth Engine, XGBoost]
-status:     training on Codeforces, shipping on GitHub
+[+] Systems online
+[+] Learning continuously
+[+] Building SYMBIOSE-TTA
+[+] Always compiling...
 ```
 
 ---
 
-### `~/ops`
-
-- **`Lprivatedexstar`** — geospatial forest intelligence for the Rif region: Sentinel-2/Sentinel-1/SRTM extraction + XGBoost biomass modeling
-- **`my-codeforces-submissions-`** — the grind, one problem at a time
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Privatedx/Privatedx/main/assets/matrix-rain.gif" width="85%" alt="Matrix digital rain" />
+</p>
 
 ---
 
-### `~/stats`
+## `~/contributions`
 
-<div align="center">
+<p align="center">
+  <b>Every commit leaves a trace.</b>
+</p>
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Privatedx&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" />
-<img height="160" src="https://streak-stats.demolab.com?user=Privatedx&theme=matrix&hide_border=true&background=000000&ring=00ff41&fire=00ff41&currStreakLabel=00ff41" />
-
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Privatedx/Privatedx/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+</p>
 
 ---
 
 ```console
 root@privatedx:~$ logout
-> Connection closed. No logs kept.
+
+> Connection closed.
+> No logs kept.
+> Until next commit...
 ```
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff41,50:003b00,100:000000&height=120&section=footer" width="100%"/>
-
-</div>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B16,100:000000&height=120&section=footer&animation=twinkling" width="100%" />
+</p>
