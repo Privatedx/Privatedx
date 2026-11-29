@@ -30,7 +30,6 @@ root@privatedx:~$ uptime
 
 [+] Systems online
 [+] Learning continuously
-[+] Building SYMBIOSE-TTA
 [+] Always compiling...
 ```
 
